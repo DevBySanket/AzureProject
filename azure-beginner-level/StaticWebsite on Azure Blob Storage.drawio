@@ -1,0 +1,60 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="ojdrQsNGfjMU5yezk6gP">
+    <mxGraphModel dx="1013" dy="636" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-21" edge="1" parent="1" source="FsFrbMvatgzL8jfRfgwJ-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="x" vertex="1">
+          <mxGeometry height="170" width="430" x="380" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-1" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Resource_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.995,0.109,0],[0.997,0.888,0],[0.003,0.888,0],[0.003,0.112,0]];labelPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="37.65" width="40" x="770" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-9" edge="1" parent="1" source="FsFrbMvatgzL8jfRfgwJ-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="FsFrbMvatgzL8jfRfgwJ-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="52" width="65" x="720" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-10" edge="1" parent="1" source="FsFrbMvatgzL8jfRfgwJ-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="FsFrbMvatgzL8jfRfgwJ-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/preview/Static_Apps.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="54" width="68" x="586" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-6" parent="1" style="html=1;whiteSpace=wrap;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="&lt;b&gt;$web&lt;/b&gt;&lt;div&gt;index,html&lt;/div&gt;&lt;div&gt;404.html&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="110" x="410" y="473" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Storage Account" vertex="1">
+          <mxGeometry height="30" width="100" x="710" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Static Website Hosting" vertex="1">
+          <mxGeometry height="30" width="100" x="571" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;shadow=0;arcSize=50;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="481" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontStyle=1" value="Public Endpoint" vertex="1">
+          <mxGeometry height="30" width="100" x="220" y="481" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-16" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#434445;aspect=fixed;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.vvd.web_browser;labelPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="52" width="73.24" x="79" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=7;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="https://web.core.windows.net" vertex="1">
+          <mxGeometry height="30" width="56" x="240" y="507" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-22" edge="1" parent="1" source="FsFrbMvatgzL8jfRfgwJ-14" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="FsFrbMvatgzL8jfRfgwJ-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FsFrbMvatgzL8jfRfgwJ-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#0b89fe, #ededed);fontSize=24;" value="&lt;b&gt;Static Web Site on Azure Blob Storage&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="721" x="79" y="322" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
